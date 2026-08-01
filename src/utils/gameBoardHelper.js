@@ -71,7 +71,7 @@ class TypeEmpty {
         return this.type;
     }
 
-    setStatus() {
+    hit() {
         this.isRemain = false;
     }
 
