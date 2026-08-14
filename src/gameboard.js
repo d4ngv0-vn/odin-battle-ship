@@ -18,6 +18,10 @@ class Gameboard {
         this.init();
     }
 
+    getSize() {
+        return this.size;
+    }
+
     init() {
         this.board = [];
         for (let i = 0; i < this.size; ++i) {
