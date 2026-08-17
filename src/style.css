@@ -10,8 +10,61 @@ table { border-collapse: collapse; border-spacing: 0;}
 
 
 
-/* #content {
+#content {
     display: grid;
-    grid-template-columns: 2fr 8fr 2fr;
+    grid-template-columns: 2fr 4fr 4fr 2fr;
     grid-template-rows: 2fr 8fr 2fr;
+}
+
+.player-board {
+    align-self: center;
+    justify-self: center;
+}
+
+#title {
+    grid-row: 1;
+    grid-column: 2 / span 2;
+    align-self: center;
+    justify-self: center;
+    font-size: 48px;
+    font-weight: 900;
+}
+
+#player1 {
+    grid-row-start: 2;
+    grid-column-start: 2;
+}
+
+#player2 {
+    grid-row-start: 2;
+    grid-column-start: 3;
+}
+
+.btn {
+    background: none;
+    background-color: #8a2be2;
+    border: none;
+    border-radius: 8px;
+    padding: 16px;
+    box-shadow: rgb(38, 57, 77) 0px 20px 30px -10px;
+}
+
+.btn:hover {
+    background-color: #560e98;
+    
+}
+
+#options {
+    display: grid;
+    column-gap: 48px;
+    grid-template-columns: 2fr 2fr 2fr 2fr;
+}
+
+#gamemode {
+    grid-column: 2;
+}
+
+/* .option-btn {
+    justify-self: center;
+    align-self: center;
 } */

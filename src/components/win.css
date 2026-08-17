@@ -1,0 +1,24 @@
+#win {
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 100dvh;
+    width: 100dvw;
+    background-color: rgba(255, 0, 0, 0.4);
+    z-index: 10;
+    /* opacity: 0.4; */
+    display: grid;
+}
+
+#play-again-btn {
+    align-self: center;
+    justify-self: center;
+}
+
+#win-txt {
+    align-self: center;
+    justify-self: center;
+    opacity: 1;
+    font-size: 48px;
+    font-weight: 900;
+}

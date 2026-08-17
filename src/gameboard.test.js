@@ -46,5 +46,27 @@ test('cannot place 2 boat at the same grid', () => {
     expect(board.placeShip(0, 0, 2, false)).toEqual(true);
     expect(board.placeShip(0, 1, 4, true)).toEqual(false);
     expect(board.placeShip(0, 0, 4, true)).toEqual(false);
+});
 
+
+test('cannot place 2 boat adjacently', () => {
+    const size = 10;
+    const board = new Gameboard(size);
+    expect(board.placeShip(0, 0, 2, false)).toEqual(true);
+    expect(board.placeShip(1, 0, 4, true)).toEqual(false);
+});
+
+
+test('call check adjacent to an adjacent ship should return false', () => {
+    const size = 10;
+    const board = new Gameboard(size);
+    expect(board.placeShip(0, 0, 2, false)).toEqual(true);
+    expect(board.checkAdjacent(1, 0)).toEqual(false);
+});
+
+test('call check adjacent to an adjacent ship part should return false', () => {
+    const size = 10;
+    const board = new Gameboard(size);
+    expect(board.placeShip(0, 0, 2, false)).toEqual(true);
+    expect(board.checkAdjacent(1, 2)).toEqual(false);
 });

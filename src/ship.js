@@ -1,8 +1,13 @@
 
 class Ship {
-    constructor(length) {
+    constructor(length, dirDown = false) {
         this.length = length;
         this.hits = 0;
+        this.dirDown = dirDown;
+    }
+
+    getDirDown() {
+        return this.dirDown;
     }
 
     hit() {

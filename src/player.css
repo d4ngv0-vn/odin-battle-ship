@@ -1,0 +1,41 @@
+.gameboard {
+    min-width: 340px;
+    min-height: 340px;
+    user-select: none;
+    align-self: center;
+    justify-self: center;
+}
+
+.grid {
+    width: 32px;
+    height: 32px;
+    border: 1px solid #b4b4ff;
+}
+
+.head-grid {
+    width: 32px;
+    height: 32px;
+    text-align: center;
+    vertical-align: middle;
+}
+
+.ship {
+    background-color: #b4b4ff;
+}
+
+.shippart {
+    background-color: #ff0000;
+}
+
+.hit {
+    background-color: #ff0000;
+}
+
+.ship.hit {
+    background-color: #ff00ff;
+
+}
+
+.turn {
+    box-shadow: rgb(255, 234, 0) 0px 20px 30px -10px;
+}

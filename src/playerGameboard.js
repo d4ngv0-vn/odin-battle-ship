@@ -1,15 +1,12 @@
 import DomTool from "./utils/DOMTool.js";
-import './gameboardScreen.css';
-import Gameboard from "./gameboard.js";
+import { TYPE_EMPTY, TYPE_SHIP_PART, TYPE_SHIP } from "./utils/gameBoardHelper.js";
 
-function GameboardScreen(board) {
-    // const dom = DomTool.create('div', [], 'gameboard');
+
+function PlayerGameboard(board, player = 1) {
+    const gameboardScreen = DomTool.create('table', ['gameboard']);
+
     const SIZE = board.getSize();
-    const gameboard = new Gameboard(SIZE);
 
-    gameboard.init();
-
-    const gameboardScreen = DomTool.create('table', ['gameboard'])
     const tbody = DomTool.create('tbody', ['table-body']);
     const thead = DomTool.create('thead', ['table-head']);
     const trow = DomTool.create('tr', ['row-col-head']);
@@ -39,11 +36,17 @@ function GameboardScreen(board) {
         DomTool.append(tableRow, [tcol]);
 
         for (let j = 0; j < SIZE; ++j) {
-            const grid = DomTool.create('td', ['grid'], `${i}-${j}`);
+            const grid = DomTool.create('td', ['grid', `player${player}-grid`], `player${player}-${i}-${j}`);
             grid.innerText = '\u00A0';
-            grid.addEventListener('click', (e) => {
-                console.log(e.currentTarget);
-            });
+    
+            if (!board.board[i][j].getStatus()) {
+                grid.classList.add('hit');
+            }
+
+            if (board.board[i][j].getType() != TYPE_EMPTY) {
+                grid.classList.add('ship');
+            }
+            
         
             DomTool.append(tableRow, [grid]);
         }
@@ -51,9 +54,7 @@ function GameboardScreen(board) {
         DomTool.append(gameboardScreen, [tbody]);
     }
 
-    // DomTool.append(dom, [gameboard]);
-
     return gameboardScreen;
 }
 
-export default GameboardScreen;
+export default PlayerGameboard;
