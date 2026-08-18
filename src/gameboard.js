@@ -34,6 +34,10 @@ class Gameboard {
         }
     }
 
+    getRemainShips() {
+        return this.shipsAmount - this.shipsDestroy;
+    }
+
     isSunk(row, col) {
         if (this.board[row][col].getType() == TYPE_EMPTY) {
             return false;

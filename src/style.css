@@ -8,7 +8,9 @@ table { border-collapse: collapse; border-spacing: 0;}
 
 /* MAIN */
 
-
+body {
+    font-family: "Roboto", sans-serif;
+}
 
 #content {
     display: grid;
@@ -62,6 +64,18 @@ table { border-collapse: collapse; border-spacing: 0;}
 
 #gamemode {
     grid-column: 2;
+}
+
+.input {
+    align-self: center;
+    padding: 8px;
+    border-radius: 8px;
+    border: none;
+    box-shadow: rgba(50, 50, 93, 0.25) 0px 6px 12px -2px, rgba(0, 0, 0, 0.3) 0px 3px 7px -3px;
+}
+
+.count {
+    justify-self: center;
 }
 
 /* .option-btn {

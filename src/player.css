@@ -39,3 +39,7 @@
 .turn {
     box-shadow: rgb(255, 234, 0) 0px 20px 30px -10px;
 }
+
+.hide {
+    display: none;
+}

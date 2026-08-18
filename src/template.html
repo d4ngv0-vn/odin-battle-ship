@@ -3,14 +3,25 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+
     <title>Document</title>
 </head>
 <body>
-    <div id="win-background">
+    <div id="fill">
 
     </div>
     <div id="content">
+        <input type="text" value="player1" id="player1-name" class="input"/>
+        <input type="text" value="player2" id="player2-name" class="input"/>
+
         <h1 id="title">BATTLE SHIP</h1>
+
+        <div class="count" id="player1-count">Ship remains: </div>
+        <div class="count" id="player2-count">Ship remains: </div>
+
         <div id="player1" class="player-board"></div>
         <div id="player2" class="player-board"></div>
     </div>

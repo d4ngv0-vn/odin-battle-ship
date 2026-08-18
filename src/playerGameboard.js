@@ -2,7 +2,7 @@ import DomTool from "./utils/DOMTool.js";
 import { TYPE_EMPTY, TYPE_SHIP_PART, TYPE_SHIP } from "./utils/gameBoardHelper.js";
 
 
-function PlayerGameboard(board, player = 1) {
+function PlayerGameboard(board, player = 1, hide = false) {
     const gameboardScreen = DomTool.create('table', ['gameboard']);
 
     const SIZE = board.getSize();
@@ -43,7 +43,11 @@ function PlayerGameboard(board, player = 1) {
                 grid.classList.add('hit');
             }
 
-            if (board.board[i][j].getType() != TYPE_EMPTY) {
+            if (!board.board[i][j].getStatus() && board.board[i][j].getType() != TYPE_EMPTY) {
+                grid.classList.add('ship');
+            }
+
+            if (board.board[i][j].getType() != TYPE_EMPTY && !hide) {
                 grid.classList.add('ship');
             }
             

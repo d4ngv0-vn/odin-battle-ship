@@ -11,7 +11,7 @@ export default function Win(playerName) {
     playAgainBtn.addEventListener('click', (e) => {
         gameHandler.reset();
         gameHandler.render();
-        const winBackground = document.querySelector('#win-background');
+        const winBackground = document.querySelector('#fill');
         DomTool.clear(winBackground);
     });
 

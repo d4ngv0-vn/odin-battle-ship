@@ -1,0 +1,18 @@
+
+#passing-screen {
+    background-color: #0000ff;
+    display: grid;
+    z-index: 10;
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 100dvh;
+    width: 100dvw;
+}
+
+#passing-txt {
+    font-size: 48px;
+    font-weight: 900;
+    align-self: center;
+    justify-self: center;
+}
